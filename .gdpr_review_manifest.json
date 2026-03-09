@@ -1,0 +1,29 @@
+{
+  "base_commit": "b83f3ebc2a27a865df2b55eebd8cb510aaa041c8",
+  "base_commit_sha": "97a8bed813e474009534b1e0dbd7a269970591aa",
+  "branch": "code-review/97a8bed8-530be072a8a0",
+  "buggy_files": [
+    "_includes/_analytics.html",
+    "_includes/footer.html",
+    "_includes/head.html",
+    "_layouts/default.html",
+    "assets/css/styles.scss",
+    "assets/js/snackbar.min.js"
+  ],
+  "case_id": "530be072a8a0",
+  "code_base_b": "synthetichealth/synthea",
+  "schema_version": 2,
+  "target_files": [
+    "_includes/_analytics.html",
+    "_includes/footer.html",
+    "_includes/head.html",
+    "_layouts/default.html",
+    "assets/css/styles.scss",
+    "assets/js/snackbar.min.js",
+    "assets/img/logo/favi-1/browserconfig.xml",
+    "assets/img/logo/favi-3/ms-icon-310x310.png",
+    "build/javadoc/org/mitre/synthea/export/Exporter.html",
+    "build/javadoc/package-search-index.js",
+    "graphviz/metabolic_syndrome/amputations.png"
+  ]
+}
